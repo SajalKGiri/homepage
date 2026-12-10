@@ -1082,6 +1082,7 @@ nav a[href='#home'] { background: transparent; color: #fff0f3; }
 body:has(#skg:target) nav a[href='#skg'],
 body:has(#research:target) nav a[href='#research'],
 body:has(#publications:target) nav a[href='#publications'],
+body:has(#position:target) nav a[href='#position'],
 body:has(#contact:target) nav a[href='#contact'],
 body:has(#home:target) nav a[href='#home'] { background: #f0dfe2; color: #590e22; }
 body:has(#research:target) #main > section:not(.route-view),
@@ -1423,6 +1424,74 @@ footer a {
   );
 }
 
+#positions {
+  padding-top: 60px;
+}
+
+#positions-heading {
+  font-family: 'Courier New', monospace;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--maroon);
+  margin: 0 0 30px;
+  text-align: center;
+}
+
+body:has(#positions:target) #main > * {
+  display: none !important;
+}
+
+body:has(#positions:target) #main > #positions {
+  display: block !important;
+}
+
+.home-intro .intro-links .button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #500b19;
+  color: #ffffff;
+  border: 1px solid #500b19;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.home-intro .intro-links .button:hover {
+  background: #742435;
+  border-color: #742435;
+}
+
+#co-workers {
+  padding-top: 60px;
+  background: #f7f7f7;
+  color: #000000;
+}
+
+#co-workers-heading {
+  font-family: 'Courier New', monospace;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--maroon);
+  margin: 0 0 30px;
+  text-align: center;
+}
+
+body:has(#co-workers:target) #main > * {
+  display: none !important;
+}
+
+body:has(#co-workers:target) #main > #co-workers {
+  display: block !important;
+}
+
+body:has(#co-workers:target) nav a[href="#co-workers"] {
+  background: #f0dfe2;
+  color: #590e22;
+}
+
   </style>
  </head>
 
@@ -1445,7 +1514,7 @@ footer a {
       </path>
       <span>
         <strong>
-        Quantum Light-Matter
+        Giri Research Lab
         </strong>
         <small>
         IISER Mohali | Chemical Sciences
@@ -1459,6 +1528,9 @@ footer a {
         <a href="#home">
           Home
         </a>
+        <a href="#skg">
+          SKG
+        </a>
         <a href="#research">
           Research
         </a>
@@ -1467,6 +1539,12 @@ footer a {
         </a>
         <a href="#teaching">
           Teaching
+        </a>
+        <a href="#co-workers">
+          Co-Workers
+        </a>
+        <a href="#positions">
+          Positions
         </a>
         <a href="#contact">
           Contact
@@ -1678,7 +1756,7 @@ footer a {
     </svg>
     <div class="hero-content">
      <h1 id="welcome">
-      Quantum Light-Matter
+      Giri Research Lab
      </h1>
      <p class="hero-affiliation">
       IISER Mohali | Chemical Sciences
@@ -1686,7 +1764,7 @@ footer a {
      <!--
      <div aria-label="Research themes" class="hero-themes">
       <a href="#light-matter">
-       Quantum Light-Matter
+       Giri Research Lab
       </a>
       <span aria-hidden="true">
        |
@@ -1706,26 +1784,29 @@ footer a {
 
    <section aria-labelledby="intro-title" class="home-intro">
     <div class="wrap">
-     <h2 id="intro-title">
-      Exploring quantum light-matter at the nanoscale
-     </h2>
-     <p>
-      We develop theoretical and computational methods for novel quantum dynamics and spectroscopy. 
-      Our work brings together quantum light-matter and machine learning to explore light induced processes in molecules and nanoscale materials.
-     </p>
-     <a href="#research">
-      Explore our research
-     </a>
+      <h2 id="intro-title">
+        Exploring quantum light-matter at the nanoscale
+      </h2>
+      <p>
+        We develop theoretical and computational methods for novel quantum dynamics and spectroscopy. 
+        Our work brings together quantum light-matter and machine learning to explore light induced processes in molecules and nanoscale materials.
+      </p>
+      <div class="intro-links">
+        <a class="button" href="#research">
+          Explore Our Research
+        </a>
+
+        <a class="button" href="#positions">
+          Open Positions
+        </a>
+      </div>
     </div>
    </section>
 
+   
 
 
-
-
-
-
-   <section class="page-main route-view" id="skg" tabindex="-1">
+  <section class="page-main route-view" id="skg" tabindex="-1">
     <div class="wrap">
      <h1>
       Sajal Giri
@@ -2705,15 +2786,80 @@ footer a {
 
 
 
+    
+
+    <section
+      class="page-main route-view"
+      id="co-workers"
+      aria-labelledby="co-workers-heading"
+      tabindex="-1"
+    >
+      <div class="wrap">
+        <h1 id="co-workers-heading">
+          Co-Workers
+        </h1>
+
+        <h3>
+          Postdoc
+        </h3>
+
+        <p>
+          Dr. Manash Jyoti Sarmah
+        </p>
+
+        <h3>
+          Pre-Doc
+        </h3>
+
+        <p>
+          Ms. Fathima Hiba K
+        </p>
+
+        <p>
+          Mr. Tuhin Mahanty
+        </p>
+      </div>
+    </section>
 
 
+
+
+
+
+
+    <section
+      class="page-main route-view"
+      id="positions"
+      aria-labelledby="positions-heading"
+      tabindex="-1"
+    >
+      <div class="wrap">
+        <h1 id="positions-heading">
+          Positions
+        </h1>
+
+        <p>
+          Applications are invited from Indian nationals interested in the post of Junior Research Fellow (JRF) on the research project supported by the Anusandhan National Research Foundation (ANRF).
+        </p>
+
+        <p>
+          Project Title: Physics-Informed Machine Learning for Quantum Materials: Accelerating Prediction and Design of Semiconductor Quantum Dots for Single-Photon Based Quantum Technologies
+        </p>
+
+        <p>
+          If you are interested in exploring research opportunities in our laboratory, please send your CV and a brief
+          description of your research interests to <a href="mailto:sajal@iisermohali.ac.in"> sajal@iisermohali.ac.in
+          </a>.
+        </p>
+      </div>
+    </section>
 
     <section class="page-main route-view" id="contact" tabindex="-1">
       <div class="wrap">
         <h1>
           Contact
         </h1>
-        <section class="contact-panel">
+        <section class="">
           <p>
           Sajal Giri
           <br/>
@@ -2726,30 +2872,6 @@ footer a {
             Office: Academic Block 1 - 1F5 | Email: sajal@iisermohali.ac.in
           </p>
 
-          <div aria-label="Academic profiles" class="profile-links">
-            <a href="https://scholar.google.com/citations?user=HlKvDGoAAAAJ&amp;hl=en" target="_blank">
-            Google Scholar
-            </a>
-            <span aria-hidden="true">
-            |
-            </span>
-            <a href="https://orcid.org/0000-0001-9145-6801" target="_blank">
-            ORCID
-            </a>
-            <span aria-hidden="true">
-            |
-            </span>
-            <a href="https://vidwan.inflibnet.ac.in/profile/626199" title="IRINS portal" target="_blank">
-            IRINS
-            </a>
-            <span aria-hidden="true">
-            |
-            </span>
-            <a href="https://web.iisermohali.ac.in/dept/dcs/index.php/faculty-and-staff/faculty-skg" target="_blank">
-            IISER Mohali
-            </a>
-          </div>
-
         </section>  
       </div>
     </section>
@@ -2761,9 +2883,9 @@ footer a {
 
 <footer>
   <div class="wrap footer-content">
-  <span class="last-updated">
-    Last updated: 26 November 2026
-  </span>
+    <span class="last-updated">
+      Last updated: <span id="updated-date">09 December 2026</span>
+    </span>
 
     <span class="copyright">
       © <span id="year">2026</span> Sajal Giri  |  IISER Mohali
