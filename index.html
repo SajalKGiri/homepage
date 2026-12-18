@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <title>
-   Quantum Dynamics and Spectroscopy | IISER Mohali
+   Sajal Giri | IISER Mohali
   </title>
   <meta content="Sajal Giri, IISER Mohali. Quantum spectroscopy and dynamics." name="description"/>
   <style>
@@ -1511,7 +1511,7 @@ main > section:not(.hero) figure.research-quote figcaption {
 body:not(:has(#positions:target)) #navigation a[href="#positions"],
 body:not(:has(#positions:target)) #navigation a[href="#positions"]:hover,
 body:not(:has(#positions:target)) #navigation a[href="#positions"]:focus {
-  background: #590e22 !important;
+  background: #500b19 !important;
   color: #ffffff !important;
   transform: none !important;
   box-shadow: none !important;
@@ -1519,7 +1519,7 @@ body:not(:has(#positions:target)) #navigation a[href="#positions"]:focus {
 
 body:has(#positions:target) #navigation a[href="#positions"] {
   background: #f0dfe2 !important;
-  color: #590e22 !important;
+  color: #500b19 !important;
 }
 
 body:has(#positions:target) #main > * {
@@ -1545,6 +1545,38 @@ body:has(#positions:target) #main > #positions {
   border-color: #500b19;
 }
 
+#co-workers .co-workers-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+}
+
+#co-workers .co-workers-columns > div {
+  padding: 0 30px;
+}
+
+#co-workers .co-workers-columns > div + div {
+  border-left: 1.5px solid #cccccc;
+}
+
+#co-workers .co-workers-columns h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  #co-workers .co-workers-columns {
+    grid-template-columns: 1fr;
+  }
+
+  #co-workers .co-workers-columns > div {
+    padding: 20px 0;
+  }
+
+  #co-workers .co-workers-columns > div + div {
+    border-left: none;
+    border-top: 1px solid #cccccc;
+  }
+}
   </style>
  </head>
 
@@ -2169,7 +2201,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.nanolett.5c05462" target="_blank">
-              Atomically Precise Nanoclusters as SERS Probes
+              Atomically precise nanoclusters as SERS probes
             </a>
           </h3>
           <p class="pub-authors">
@@ -2190,7 +2222,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/jacs.5c17689" target="_blank">
-              Quantum Light Imaging of the Plant Root-Rhizobacteria-System
+              Quantum light imaging of the plant root-rhizobacteria-system
               Using iLOV Fluorescence
             </a>
           </h3>
@@ -2213,8 +2245,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/jacs.5c18709" target="_blank">
-              Plasmon-Assisted Electrochemical Epoxidation
-              using Water as an Oxidant
+              Plasmon-assisted electrochemical epoxidation using water as an oxidant
             </a>
           </h3>
           <p class="pub-authors">
@@ -2255,8 +2286,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpcc.5c02818" target="_blank">
-              Density Functional Tight-Binding Enables Tractable
-              Studies of Quantum Plasmonics
+              Density functional tight-binding enables tractable studies of quantum plasmonics
             </a>
           </h3>
           <p class="pub-authors">
@@ -2277,7 +2307,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpclett.5c00836" target="_blank">
-              Enhanced Photochemical Reaction Rates with Entangled Photons
+              Enhanced photochemical reaction rates with entangled photons
             </a>
           </h3>
           <p class="pub-authors">
@@ -2316,7 +2346,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jctc.4c01302" target="_blank">
-              Plasmon Dynamics in Nanoclusters: Dephasing Revealed by Excited States Evaluation
+              Plasmon dynamics in nanoclusters: Dephasing revealed by excited states evaluation
             </a>
           </h3>
           <p class="pub-authors">
@@ -2336,7 +2366,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpcc.4c05828" target="_blank">
-              Modeling Surface-Enhanced Raman Scattering of Au-Pyrazine and Au-Pyrazine-Au Nanorod Dimer Systems with the TD-DFTB Method
+              Modeling surface-enhanced Raman scattering of Au-pyrazine and Au-pyrazine-Au nanorod dimer systems with the TD-DFTB method
             </a>
           </h3>
           <p class="pub-authors">
@@ -2375,7 +2405,7 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpclett.4c01948" target="_blank">
-              Impact of Classical and Quantum Light on Donor-Acceptor-Donor Molecules
+              Impact of classical and quantum light on donor-acceptor-donor molecules
             </a>
           </h3>
           <p class="pub-authors">
@@ -2431,6 +2461,26 @@ body:has(#positions:target) #main > #positions {
         </div>
       </li>
 
+      <!-- BOOK CHAPTER -->
+      <li>
+        <span class="pub-year">2024</span>
+        <div>
+          <h3>
+            <a href="https://doi.org/10.1007/978-981-97-5818-0_1" target="_blank">
+              Plasmon-enhanced spectroscopy and photocatalysis
+            </a>
+          </h3>
+          <p class="pub-authors">
+            <strong>S. K. Giri</strong> and G. C. Schatz
+          </p>
+          <p class="pub-journal">
+            In <em>Surface- and Tip-Enhanced Raman Scattering Spectroscopy</em>,
+            Springer, pp. 3-17 (2024). Book chapter.
+            <a href="https://doi.org/10.1007/978-981-97-5818-0_1" target="_blank">DOI</a>
+          </p>
+        </div>
+      </li>
+
 
       <li>
         <span class="pub-year">2023</span>
@@ -2459,9 +2509,9 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpcc.3c00006" target="_blank">
-              Photodissociation of H<sub>2</sub> on Ag and Au Nanoparticles:
-              Effect of Size and Plasmon versus Interband Transitions
-              on Threshold Intensities for Dissociation
+              Photodissociation of H<sub>2</sub> on Ag and Au nanoparticles:
+              Effect of size and plasmon versus interband transitions
+              on threshold intensities for dissociation
             </a>
           </h3>
           <p class="pub-authors">
@@ -2481,8 +2531,8 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1021/acs.jpclett.2c02842" target="_blank">
-              Manipulating Two-Photon Absorption of Molecules through
-              Efficient Optimization of Entangled Light
+              Manipulating two-photon absorption of molecules through
+              efficient optimization of entangled light
             </a>
           </h3>
           <p class="pub-authors">
@@ -2543,8 +2593,8 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1103/PhysRevLett.124.113201" target="_blank">
-              Purifying Electron Spectra from Noisy Pulses with
-              Machine Learning Using Synthetic Hamilton Matrices
+              Purifying electron spectra from noisy pulses with
+              machine learning using synthetic Hamilton matrices
             </a>
           </h3>
           <p class="pub-authors">
@@ -2583,8 +2633,8 @@ body:has(#positions:target) #main > #positions {
         <div>
           <h3>
             <a href="https://doi.org/10.1103/PhysRevLett.121.153203" target="_blank">
-              Adiabatic Passage to the Continuum:
-              Controlling Ionization with Chirped Laser Pulses
+              Adiabatic passage to the continuum:
+              Controlling ionization with chirped laser pulses
             </a>
           </h3>
           <p class="pub-authors">
@@ -2634,27 +2684,6 @@ body:has(#positions:target) #main > #positions {
           </p>
         </div>
       </li>
-
-      <!-- BOOK CHAPTER -->
-      <li>
-        <span class="pub-year">2024</span>
-        <div>
-          <h3>
-            <a href="https://doi.org/10.1007/978-981-97-5818-0_1" target="_blank">
-              Plasmon-Enhanced Spectroscopy and Photocatalysis
-            </a>
-          </h3>
-          <p class="pub-authors">
-            <strong>S. K. Giri</strong> and G. C. Schatz
-          </p>
-          <p class="pub-journal">
-            In <em>Surface- and Tip-Enhanced Raman Scattering Spectroscopy</em>,
-            Springer, pp. 3-17 (2024). Book chapter.
-            <a href="https://doi.org/10.1007/978-981-97-5818-0_1" target="_blank">DOI</a>
-          </p>
-        </div>
-      </li>
-
 
      </ol>
     </div>
@@ -2744,25 +2773,31 @@ body:has(#positions:target) #main > #positions {
           Co-Workers
         </h1>
 
-        <h3>
-          Postdoc
-        </h3>
+        <div class="co-workers-columns">
+          <div>
+            <h3>
+              PostDoc
+            </h3>
 
-        <p>
-          Dr. Manash Jyoti Sarmah
-        </p>
+            <p>
+              Dr. Manash Jyoti Sarmah
+            </p>
+          </div>
 
-        <h3>
-          Pre-Doc
-        </h3>
+          <div>
+            <h3>
+              PreDoc
+            </h3>
 
-        <p>
-          Ms. Fathima Hiba K
-        </p>
+            <p>
+              Ms. Fathima Hiba K
+            </p>
 
-        <p>
-          Mr. Tuhin Mahanty
-        </p>
+            <p>
+              Mr. Tuhin Mahanty
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2866,7 +2901,7 @@ body:has(#positions:target) #main > #positions {
 <footer>
   <div class="wrap footer-content">
     <span class="last-updated">
-      Last updated: 09 December 2026
+      Updated: 18 December 2026
     </span>
 
     <span class="copyright">
